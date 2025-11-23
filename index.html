@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ExploraMundo - Agencia de Viajes</title>
+  <link rel="icon" href="img/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <section class="banner">
+    <div class="banner-inner">
+      <img src="img/banner1.jpg" class="banner-img active">
+      <img src="img/banner2.jpg" class="banner-img">
+      <img src="img/banner3.jpg" class="banner-img">
+    </div>
+  </section>
+
+  <div class="banner-text">
+    <h2 class="animated-title">Explora lugares. Crea recuerdos.</h2>
+  </div>
+  <header class="site-header">
+    <div class="brand">
+      <h1 class="logo" aria-label="Explora Mundo"></h1>
+    </div>
+    <nav class="nav">
+      <a href="#destinos" aria-label="Destinos"></a>
+      <a href="#ofertas" aria-label="Ofertas"></a>
+      <a href="#contacto" aria-label="Contacto"></a>
+    </nav>
+  </header>
+
+  <main class="grid-area">
+
+    <section class="three-columns">
+      <article class="col col-image">
+        <h3>Promociones destacadas</h3>
+        <img src="img/ppromo.jpg" class="responsive-img">
+        <p>Paquetes 7 días desde <strong>$699</strong>. Incluye hospedaje y tours.</p>
+      </article>
+
+      <article class="col col-info" id="destinos">
+        <h3>Top destinos</h3>
+        <ul>
+          <li>Playa Paraíso — 5 noches</li>
+          <li>Montañas Andinas — Trek de 3 días</li>
+          <li>Ciudad Cultural — Tour gastronómico</li>
+        </ul>
+        <p>ExploraMundo diseña experiencias a medida para cada viajero.</p>
+      </article>
+
+      <aside class="col col-form" id="contacto">
+        <h3>Contáctanos / Suscríbete</h3>
+        <form id="contact-form">
+          <label>Nombre</label>
+          <input type="text" id="name" required>
+
+          <label>Email</label>
+          <input type="email" id="email" required>
+
+          <label>Mensaje (opcional)</label>
+          <textarea id="message" rows="3"></textarea>
+
+          <button type="submit" class="btn">Enviar</button>
+        </form>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="address">
+        <p>ExploraMundo - Av. Turismo 123, Lima, Perú</p>
+        <p>Email: contacto@exploramundo.example</p>
+      </div>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        <a href="#" aria-label="X"><i class="fab fa-x" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <p>&copy; <span id="year"></span> ExploraMundo</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>
